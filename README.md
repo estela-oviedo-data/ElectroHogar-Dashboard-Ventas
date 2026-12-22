@@ -11,7 +11,7 @@ Análisis de ventas 2026 de una cadena de electrodomésticos: limpieza de datos,
 
 ## Resultados 2026
 - Venta neta: $59.853 M (22.000 transacciones tras quitar 350 duplicadas).
-- Mes más alto: enero ($5.129 M). Más bajo: febrero ($4.531 M).
+- Mes más alto: julio ($5.253 M). Más bajo: febrero ($4.531 M).
 - Pronóstico 2027: $61.164 M en total. La tendencia (+9 M/mes) no es estadísticamente significativa (p = 0,61): la serie es prácticamente plana.
 
 ## Hallazgos de calidad de datos
